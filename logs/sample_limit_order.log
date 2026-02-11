@@ -1,0 +1,4 @@
+2026-02-11 10:05:16 | INFO | OrderService | Placing order request=OrderRequest(symbol='BTCUSDT', side='SELL', order_type='LIMIT', quantity=0.001, price=75000.0)
+2026-02-11 10:05:16 | INFO | BinanceFuturesClient | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'newOrderRespType': 'RESULT', 'price': 75000.0, 'timeInForce': 'GTC', 'timestamp': '***'}
+2026-02-11 10:05:17 | INFO | BinanceFuturesClient | Response status=200 body={"orderId":11223345,"symbol":"BTCUSDT","status":"NEW","executedQty":"0","avgPrice":"0.00"}
+2026-02-11 10:05:17 | INFO | OrderService | Order placed successfully orderId=11223345
