@@ -1,4 +1,4 @@
-# Binance Futures Testnet Trading Bot (Python)
+#  Trading Bot 
 
 A small CLI-based trading bot that places **MARKET** and **LIMIT** orders on **Binance Futures Testnet (USDT-M)** using signed REST API calls.
 
